@@ -1,1 +1,1 @@
-Welcome to the stockz wiki!
+bem vindo a wiki do Stockz!
