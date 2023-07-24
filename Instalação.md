@@ -11,4 +11,4 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
     &emsp; execute o comando `py manage.py runserver`<br />
 
 pronto, o back esta pronto para ser consumido pelo front end.<br /> 
-caso tenha alguma duvida acesse o nosso [guia de endpoints](https://i.pinimg.com/736x/b6/1b/42/b61b42826bda497cbd4aef9b52b4a027.jpg) verificar os endpoints disponibilizados pelo back e como acessa-los.
+caso tenha alguma duvida acesse o nosso [guia de endpoints](https://i.pinimg.com/736x/b6/1b/42/b61b42826bda497cbd4aef9b52b4a027.jpg) para verificar os endpoints que disponibilizados pelo back.
