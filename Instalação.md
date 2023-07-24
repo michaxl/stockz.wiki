@@ -2,7 +2,7 @@ Documentação detalhada sobre a instalação do ambiente de desenvolvimento e s
 
 #Back-end
 * Tenha o python instalado em sua maquina<br />
-  baixe ou clone o projeto<br />
+  baixe ou clone (`git clone [url-do-projeto]`) o projeto<br />
   * Dentro da pasta do projeto:<br />
     &emsp; execute o comando `py -m venv env`<br />
     &emsp; execute o comando `env\Scripts\activate`<br />
