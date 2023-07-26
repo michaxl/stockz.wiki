@@ -14,7 +14,7 @@ pronto, o back esta pronto para ser consumido pelo front end.<br />
 caso tenha alguma duvida acesse o nosso [guia de endpoints](https://i.pinimg.com/736x/b6/1b/42/b61b42826bda497cbd4aef9b52b4a027.jpg) para verificar os endpoints que disponibilizados pelo back.
 
 # Front-End
-*Tenha o Node.js instalado em sua maquina<br />
+* Tenha o Node.js instalado em sua maquina<br />
   baixe ou clone (`git clone [url-do-projeto]`) o projeto<br />
 * Dentro da pasta do projeto (frontend):<br />
     &emsp; execute o comando `npm install`<br />
