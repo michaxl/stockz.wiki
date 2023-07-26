@@ -15,9 +15,9 @@ caso tenha alguma duvida acesse o nosso [guia de endpoints](https://i.pinimg.com
 
 # Front-End
 * Tenha o Node.js instalado em sua maquina<br />
-  baixe ou clone (`git clone [url-do-projeto]`) o projeto<br />
-* Dentro da pasta do projeto (frontend):<br />
+baixe ou clone (`git clone [url-do-projeto]`) o projeto<br />
+    * Dentro da pasta do projeto (frontend):<br />
     &emsp; execute o comando `npm install`<br />
     &emsp; execute o comando `npm run dev`<br />
 
-pronto, o front esta pronto para consumir o backend
+pronto, o front esta pronto para consumir o backend.
